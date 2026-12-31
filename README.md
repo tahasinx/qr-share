@@ -171,7 +171,7 @@ The default is the free public PeerJS cloud (`0.peerjs.com`), which has no uptim
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Copyright (c) 2026 Tahasin Islam. All rights reserved. See [LICENSE](LICENSE).
 
 Built with [PeerJS](https://peerjs.com/) (MIT), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT), the [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk) typeface (OFL), and icons adapted from [Lucide](https://lucide.dev) (ISC).
 
