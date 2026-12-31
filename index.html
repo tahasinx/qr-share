@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com https://api.emailjs.com; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>QRShare: send files between devices, peer to peer</title>
   <meta name="description" content="Send files and messages straight from one browser to another. Scan a QR code to connect. No accounts, no uploads to a server.">
@@ -21,6 +21,7 @@
   <script src="assets/vendor/peerjs-1.5.5.min.js" defer></script>
   <script src="assets/vendor/qrcode-generator-1.4.4.js" defer></script>
   <script type="module" src="assets/js/app.js"></script>
+  <script src="assets/js/ping.js" defer></script>
   <script src="assets/js/thedev.js" defer></script>
 </head>
 <body>
